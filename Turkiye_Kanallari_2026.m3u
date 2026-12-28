@@ -1,0 +1,76 @@
+#EXTM3U
+
+# --- ULUSAL ---
+#EXTINF:-1 group-title="Ulusal",TRT 1
+https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 group-title="Ulusal",ATV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+#EXTINF:-1 group-title="Ulusal",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 group-title="Ulusal",Show TV
+https://ciner-live.daioncdn.net/showtv/showtv.m3u8
+#EXTINF:-1 group-title="Ulusal",Star TV
+https://dogus-live.daioncdn.net/startv/playlist.m3u8
+#EXTINF:-1 group-title="Ulusal",TV8
+https://tv8-live.daioncdn.net/tv8/tv8.m3u8
+#EXTINF:-1 group-title="Ulusal",Kanal 7
+https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8
+#EXTINF:-1 group-title="Ulusal",NOW TV
+http://116.202.238.88/FOXTV_TR/index.m3u8
+
+# --- HABER ---
+#EXTINF:-1 group-title="Haber",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 group-title="Haber",TGRT Haber
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 group-title="Haber",NTV
+https://dogus-live.daioncdn.net/ntv/playlist.m3u8
+#EXTINF:-1 group-title="Haber",CNN Türk
+https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
+#EXTINF:-1 group-title="Haber",Haber Global
+https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8
+#EXTINF:-1 group-title="Haber",Halk TV
+https://halktv-live.ercdn.net/halktv/halktv.m3u8
+# Koza TV: resmi canlı sayfa mevcut; doğrudan M3U/HLS adresi doğrulanamadığı için eklenmedi.
+
+# --- SPOR ---
+#EXTINF:-1 group-title="Spor",TRT Spor
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Spor",TRT Spor Yıldız
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Spor",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 group-title="Spor",HT Spor
+https://ciner-live.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 group-title="Spor",Sports TV
+https://live.sportstv.com.tr/hls/low/sportstv.m3u8
+
+# --- BELGESEL ---
+#EXTINF:-1 group-title="Belgesel",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Belgesel",DMAX
+https://dogus-live.daioncdn.net/dmax/dmax.m3u8
+#EXTINF:-1 group-title="Belgesel",TLC
+https://dogus-live.daioncdn.net/tlc/tlc.m3u8
+#EXTINF:-1 group-title="Belgesel",TGRT Belgesel
+https://tgrt-live.ercdn.net/tgrtbelgesel/tgrtbelgesel.m3u8
+#EXTINF:-1 group-title="Belgesel",GZT
+https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
+#EXTINF:-1 group-title="Belgesel",Yaban TV
+https://uzunmuhalefet.serv00.net/canlitv2.php?id=12044&.m3u8
+
+# --- MODA ---
+# Miami TV kanallarının doğrudan HLS adresleri, herkese açık bir M3U listesinde yayımlanmış.
+# Yayınların her biri Televizo içinde ayrıca test edilmelidir.
+#EXTINF:-1 group-title="Moda",Miami TV Fashion
+https://webstream.miamitv.com/miamitvfashion/_definst_/fashion/playlist.m3u8
+#EXTINF:-1 group-title="Moda",Miami TV DJ
+https://webstream.miamitv.com/miamitvDJ/_definst_/miamitvDJ/playlist.m3u8
+#EXTINF:-1 group-title="Moda",Miami TV Models
+https://webstream.miamitv.com/miamitvmodels/_definst_/models/playlist.m3u8
+#EXTINF:-1 group-title="Moda",Miami TV Music
+https://webstream.miamitv.com/miamitvmusic/_definst_/miamitvmusic/playlist.m3u8
+#EXTINF:-1 group-title="Moda",Miami TV Positive Jamz
+https://webstream.miamitv.com/positivejamz/_definst_/positivejamz/playlist.m3u8
+#EXTINF:-1 group-title="Moda",Miami TV Latino
+https://webstream.miamitv.com/Latino/_definst_/Latino/playlist.m3u8
